@@ -1,0 +1,12 @@
+bench/bin/
+bench/.venv/
+solves/*/sol
+solves/*/a.out
+
+*.o
+*.out
+__pycache__/
+*.pyc
+
+.vscode/
+.idea/
